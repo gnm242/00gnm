@@ -1,22 +1,3 @@
 {
-  "users": {
-    "NNNNNNNNNNNNNNNNNNNNNNNNNNNNN": {
-      "user_name": "Noman NZG",
-      "status": "active",
-      "duration": "5day",
-      "freeze_seconds": 5,
-      "custom_notice": "آپ کا ا!",
-      "urgent_alert": "HII",
-      "urgent_urdu_alert": "آپ کی پیمنٹ پینڈنگ ہے!"
-    },
-    "fb8538787eb30da9c0232860f7612c8176fb3fc91b529ab1b54b3c979f9267bf---": {
-      "user_name": "Ali Hassan",
-      "status": "active",
-      "duration": "400day",
-      "freeze_seconds": 10,
-      "custom_notice": "مبارک ہو 400 سبسکرپشن مل چکا ہے انجوائے کرو این زیڈ جی 73 کی طرف سے اللہ حافظ ",
-      "urgent_alert": "Congratulations, 400 subscriptions have been received. Enjoy. May Allah protect you from NZG73.",
-      "urgent_urdu_alert": "Congratulations, 400 subscriptions have been received. Enjoy. May Allah protect you from NZG73.!"
-    }
-  }
+  "users": {}
 }
